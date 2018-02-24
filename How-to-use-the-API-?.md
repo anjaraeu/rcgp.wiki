@@ -18,7 +18,7 @@ If a want C++ for exemple : https://rcgp.nsa.ovh/api/?language=cpp
 
 If a want JavaScript for exemple : https://rcgp.nsa.ovh/raw.php?language=js
 
-__Note : You can use this as src for an <img> tag also !__
+_Note : You can use this as src for an `<img>` tag also !_
 
 ![js](https://rcgp.nsa.ovh/raw.php?language=js)
 

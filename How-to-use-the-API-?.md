@@ -16,7 +16,9 @@ If a want C++ for exemple : https://rcgp.nsa.ovh/api/?language=cpp
 * If you need a specific language, you can check the list of languages by calling https://rcgp.nsa.ovh/raw.php?listlanguages
 * And with that you can specify the language you want by calling https://rcgp.nsa.ovh/raw.php?language=
 
-If a want JavaScript for exemple : https://rcgp.nsa.ovh/api/?language=js
+If a want JavaScript for exemple : https://rcgp.nsa.ovh/raw.php?language=js
+
+__Note : You can use this as src for an <img> tag also !__
 
 ![js](https://rcgp.nsa.ovh/raw.php?language=js)
 

@@ -6,7 +6,7 @@
 * If you need a specific language, you can check the list of languages by calling https://rcgp.nsa.ovh/api/?listlanguages
 * And with that you can specify the language you want by calling https://rcgp.nsa.ovh/api/?language=
 
-If a want C++ for exemple : https://rcgp.nsa.ovh/api/?language=cpp
+If you want C++ for example : https://rcgp.nsa.ovh/api/?language=cpp
 
 ![cpp](https://rcgp.nsa.ovh/raw.php?language=cpp)
 
@@ -16,7 +16,7 @@ If a want C++ for exemple : https://rcgp.nsa.ovh/api/?language=cpp
 * If you need a specific language, you can check the list of languages by calling https://rcgp.nsa.ovh/raw.php?listlanguages
 * And with that you can specify the language you want by calling https://rcgp.nsa.ovh/raw.php?language=
 
-If a want JavaScript for exemple : https://rcgp.nsa.ovh/raw.php?language=js
+If you want JavaScript for example : https://rcgp.nsa.ovh/raw.php?language=js
 
 _Note : You can use this as src for an `<img>` tag also !_
 

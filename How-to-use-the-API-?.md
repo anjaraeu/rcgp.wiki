@@ -15,7 +15,7 @@ If you want C++ for example : https://rcgp.nsa.ovh/api/?language=cpp
 ## If json isn't your thing and you want a picture directly, you can use the raw api.
 
 * If you want a random picture from all languages, just call https://rcgp.nsa.ovh/raw.php
-* If you need a specific language, you can check the list of languages by calling https://rcgp.nsa.ovh/raw.php?listlanguages
+* If you need a specific language, you can check the list of languages by calling https://rcgp.nsa.ovh/api/?listlanguages
 * And with that you can specify the language you want by calling https://rcgp.nsa.ovh/raw.php?language=
 
 If you want JavaScript for example : https://rcgp.nsa.ovh/raw.php?language=js

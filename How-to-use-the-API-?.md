@@ -2,7 +2,7 @@
 
 _and also, no rate limits but remain cool :)_
 
-## Every request will return a json file.
+## Every request will return a json output.
 
 * If you want a random picture from all languages, just call https://rcgp.nsa.ovh/api
 * If you need a specific language, you can check the list of languages by calling https://rcgp.nsa.ovh/api/?listlanguages

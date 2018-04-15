@@ -38,7 +38,7 @@ To solve this problem (unless NodeJS developpers fix this stupid issue) you need
 Here is an exemple of how to do it.
 
 ```js
-// I totally disapprove what that thing up says
+// I totally disapprove what that thing up says -- leonekmi
 const https = require('https');
 
 req = https.request({

@@ -24,4 +24,39 @@ _Note : You can use this as src for an `<img>` tag also !_
 
 ![js](https://rcgp.nsa.ovh/raw.php?language=js)
 
-Enjoy :D
+Enjoy :D 
+
+
+## Issues that we are already aware of.
+
+### The "NodeJS is crap" case
+
+In NodeJS, the auto negociation process for ECC curve is crap, so if you try to use the api with NodeJS, generally it will return a magnificent error.
+
+To solve this problem (unless NodeJS developpers fix this stupid issue) you need to specify the curve to use.
+
+Here is an exemple of how to do it.
+
+```js
+const https = require('https');
+
+req = https.request({
+	hostname: 'rcgp.nsa.ovh',
+	port: 443,
+	path: '/api/',
+	method: 'GET',
+	ecdhCurve: 'sect571r1'
+}, (res) => {
+	var data;
+
+	res.on('data', (d) => {
+		data = data + d;
+	});
+
+	res.on('end', () => {
+		var json = JSON.parse(data);
+		// do something here
+	});
+});
+req.end();
+```

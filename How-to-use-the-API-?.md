@@ -46,7 +46,7 @@ req = https.request({
 	port: 443,
 	path: '/api/',
 	method: 'GET',
-	ecdhCurve: 'sect571r1'
+	ecdhCurve: 'X25519' // Or any other curve supported by the webserver.
 }, (res) => {
 	var data;
 

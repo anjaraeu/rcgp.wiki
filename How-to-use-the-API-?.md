@@ -1,6 +1,6 @@
 # It is really simple.
 
-_and also, no rate limits but remain cool :)_
+Your are limited to 1000 requests per minute per ip address, so unless you spam the api you should be fine :)
 
 ## Every request will return a json output.
 

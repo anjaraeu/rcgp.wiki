@@ -4,14 +4,16 @@ _and also, no rate limits but remain cool :)_
 
 ## Every request will return a json output.
 
-* If you want a random picture from all languages, just call https://rcgp.anjara.eu/api
-* If you need a specific language, you can check the list of languages by calling https://rcgp.anjara.eu/api/?listlanguages
-* And with that you can specify the language you want by calling https://rcgp.anjara.eu/api/?language=
+* If you want a random picture from all languages, just call https://rcgp.anjara.eu/api/image
+* If you need a specific language, you can check the list of languages by calling https://rcgp.anjara.eu/api/categories
+* And with that you can specify the language you want by calling https://rcgp.anjara.eu/api/image/{category}
 
-If you want C++ for example : https://rcgp.anjara.eu/api/?language=cpp
+If you want C++ for example : https://rcgp.anjara.eu/api/image/cpp
 
 ![cpp](https://rcgp.anjara.eu/raw.php?language=cpp)
 
+## Raw API is not implemented in the revamp yet :P
+```
 ## If json isn't your thing and you want a picture directly, you can use the raw api.
 
 * If you want a random picture from all languages, just call https://rcgp.anjara.eu/raw.php
@@ -23,6 +25,7 @@ If you want JavaScript for example : https://rcgp.anjara.eu/raw.php?language=js
 _Note : You can use this as src for an `<img>` tag also !_
 
 ![js](https://rcgp.anjara.eu/raw.php?language=js)
+```
 
 Enjoy :D 
 
@@ -44,7 +47,7 @@ const https = require('https');
 req = https.request({
 	hostname: 'rcgp.anjara.eu',
 	port: 443,
-	path: '/api/',
+	path: '/api/image',
 	method: 'GET',
 	ecdhCurve: 'X25519' // Or any other curve supported by the webserver.
 }, (res) => {

@@ -10,22 +10,21 @@ Your are limited to 1000 requests per minute per ip address, so unless you spam 
 
 If you want C++ for example : https://rcgp.anjara.eu/api/image/cpp
 
-![cpp](https://rcgp.anjara.eu/raw.php?language=cpp)
+![cpp](https://rcgp.anjara.eu/api/raw/cpp)
 
 ## Raw API is not implemented in the revamp yet :P
-```
+
 ## If json isn't your thing and you want a picture directly, you can use the raw api.
 
-* If you want a random picture from all languages, just call https://rcgp.anjara.eu/raw.php
-* If you need a specific language, you can check the list of languages by calling https://rcgp.anjara.eu/api/?listlanguages
-* And with that you can specify the language you want by calling https://rcgp.anjara.eu/raw.php?language=
+* If you want a random picture from all languages, just call https://rcgp.anjara.eu/api/raw
+* If you need a specific language, you can check the list of languages by calling https://rcgp.anjara.eu/api/categories
+* And with that you can specify the language you want by calling https://rcgp.anjara.eu/api/raw/{category}
 
-If you want JavaScript for example : https://rcgp.anjara.eu/raw.php?language=js
+If you want JavaScript for example : https://rcgp.anjara.eu/api/raw/js
 
 _Note : You can use this as src for an `<img>` tag also !_
 
-![js](https://rcgp.anjara.eu/raw.php?language=js)
-```
+![js](https://rcgp.anjara.eu/api/raw/js)
 
 Enjoy :D 
 

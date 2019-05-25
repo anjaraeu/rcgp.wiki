@@ -12,8 +12,6 @@ If you want C++ for example : https://rcgp.anjara.eu/api/image/cpp
 
 ![cpp](https://rcgp.anjara.eu/api/raw/cpp)
 
-## Raw API is not implemented in the revamp yet :P
-
 ## If json isn't your thing and you want a picture directly, you can use the raw api.
 
 * If you want a random picture from all languages, just call https://rcgp.anjara.eu/api/raw
